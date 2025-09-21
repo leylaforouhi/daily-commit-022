@@ -7,4 +7,4 @@ def read_file(filename):
 
 if __name__ == "__main__":
     content = read_file("note.txt")
-    print(f"File content:\n{conten]}")
+    print(f"File content:\n{contenart}")
